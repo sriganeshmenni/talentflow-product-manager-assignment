@@ -1,0 +1,24 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Downloaded recruiting records may contain personal data.
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Generated schema documents are based on the configured Airtable base.
+reports/airtable_schema.json
+reports/airtable_schema.md
+reports/fetch_summary.json
+
+# Sensitive assignment documents
+submission.md.docx
+CANDIDATE_PACK_PM.md.docx
+
+# Python temporary files
+*.log
